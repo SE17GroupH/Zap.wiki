@@ -1,3 +1,7 @@
+##Current build setup and deployment
+- builds for every commit in every branch
+- deploys apk for tags on master branch
+
 Travis supports encrypted environment variable for keys/passwords. These are encrypted with your travis account keys:
 - declare it in travis gui
 - declare it in .travis.yml file in encrypted form.
