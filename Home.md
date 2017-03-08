@@ -21,5 +21,5 @@ A short summary of what we have accomplished and learned in this project so far:
     - Securely communicate API keys for remote builds
 - Project Management
     - Work in dev/feature branches, use PRs
-    - Learn Issue management with Labels, Milestones.
+    - Learn Issue management, bugs/features tracking, with Labels, Milestones.
     - Work with Git tags, and GitHub releases
